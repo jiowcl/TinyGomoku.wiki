@@ -6,6 +6,12 @@
 - Click the `Local` button on the main menu.  
 - The screen will switch to the chessboard. Two players can now take turns clicking on the board to place black and white pieces.  
 
+## Local Game with AI  
+
+- Launch the game executable.  
+- Click the `vs AI` button on the main menu.  
+- The screen will switch to the chessboard. You can now take turns clicking on the board to place black and white pieces with AI.  
+
 ## LAN Multiplayer  
 
 ### Step 1: Host Creates a Room  
